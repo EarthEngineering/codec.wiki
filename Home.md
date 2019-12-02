@@ -1,1 +1,1 @@
-Welcome to the codec wiki!
+[Codec Specification](https://github.com/EarthEngineering/codec/wiki/Codec-Specification)
