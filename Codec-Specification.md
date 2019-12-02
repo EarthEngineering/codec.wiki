@@ -12,10 +12,6 @@
 
 This document proposes a checksummed base32 address format for the [EARTH Network](https://www.earth.engineering). 
 
-### Copyright
-
-This BIP is licensed under the 2-clause BSD license.
-
 ### Motivation
 
 For most of its history, Bitcoin has relied on base58 addresses with a
@@ -394,3 +390,7 @@ separator).
 ## Acknowledgements
 
 This work is based on the [Bech 32 specification](https://github.com/bitcoin/bips/blob/master/bip-0173.mediawiki) and improves on it as needed.
+
+### Copyright
+
+This BIP is licensed under the 2-clause BSD license.
